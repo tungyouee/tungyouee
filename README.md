@@ -1,10 +1,10 @@
 # My Digital literacy & AI Portfolio
 ## About me
-I'm first-year student studying Imformatiom Technology at CADT.
+I'm first-year student studying Computer Science at CADT.
 ## What I Learn 
 - How to verify AI output
 - How to write clear, specific prompts
-- How to spot common AI mistake 
+- How AI work, AI mistakes 
 - How to organize reseacrh note  
 ## Tools I Use
 - zotoro: saved and cited source
