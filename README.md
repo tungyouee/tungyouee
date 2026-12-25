@@ -11,4 +11,4 @@ I'm first-year student studying Computer Science at CADT.
 - google schorla: searched and found academic articles and referances
 - chatgpt: for brainstormed ideas
 ## Contact
-linkedin.com/in/youee-cadt
+[https://github.com/tungyouee](https://github.com/tungyouee)
