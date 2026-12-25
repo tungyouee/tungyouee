@@ -11,3 +11,4 @@ I'm first-year student studying Imformatiom Technology at CADT.
 - google schorla: searched and found academic articles and referances
 - chatgpt: for brainstormed ideas
 ## Contact
+tungyouee29@gmail.com
